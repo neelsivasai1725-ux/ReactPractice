@@ -9,7 +9,7 @@ function App() {
 
   return (
    <div className="App">
-      <ParentCounter index={1} value={2}/>
+      <ParentCounter />
     </div>
   )
 }

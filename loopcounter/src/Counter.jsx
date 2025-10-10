@@ -2,7 +2,7 @@ import React from "react";
 import { useState } from "react";
 
 function Counter({ index, value }) {
-  let [count,setCount]= useState(0);
+  let [count,setCount]= useState(value);
   const increment = () => {
     setCount(count+1);
 
